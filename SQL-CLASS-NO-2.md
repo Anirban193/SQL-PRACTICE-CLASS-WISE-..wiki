@@ -1810,5 +1810,121 @@ Empno Full Name 				     Monthly Sal Yearly Sal deptno
 
 107 rows selected.
 
+SQL> select employee_id "Empno",first_name || ' ' || last_name "Full Name",salary "Monthly Sal",
+  2  salary*12 "Yearly Sal",salary*.10 "PF",department_id "deptno" from employees;
+
+Empno Full Name 				     Monthly Sal Yearly Sal	    PF deptno
+----- ---------------------------------------------- ----------- ---------- ---------- ------
+  100 Steven King					   24000     288000	  2400	   90
+  101 Neena Kochhar					   17000     204000	  1700	   90
+  102 Lex De Haan					   17000     204000	  1700	   90
+  103 Alexander Hunold					    9000     108000	   900	   60
+  104 Bruce Ernst					    6000      72000	   600	   60
+  105 David Austin					    4800      57600	   480	   60
+  106 Valli Pataballa					    4800      57600	   480	   60
+  107 Diana Lorentz					    4200      50400	   420	   60
+  108 Nancy Greenberg					   12008     144096	1200.8	  100
+  109 Daniel Faviet					    9000     108000	   900	  100
+  110 John Chen 					    8200      98400	   820	  100
+  111 Ismael Sciarra					    7700      92400	   770	  100
+  112 Jose Manuel Urman 				    7800      93600	   780	  100
+  113 Luis Popp 					    6900      82800	   690	  100
+  114 Den Raphaely					   11000     132000	  1100	   30
+  115 Alexander Khoo					    3100      37200	   310	   30
+  116 Shelli Baida					    2900      34800	   290	   30
+  117 Sigal Tobias					    2800      33600	   280	   30
+  118 Guy Himuro					    2600      31200	   260	   30
+  119 Karen Colmenares					    2500      30000	   250	   30
+  120 Matthew Weiss					    8000      96000	   800	   50
+  121 Adam Fripp					    8200      98400	   820	   50
+  122 Payam Kaufling					    7900      94800	   790	   50
+  123 Shanta Vollman					    6500      78000	   650	   50
+  124 Kevin Mourgos					    5800      69600	   580	   50
+  125 Julia Nayer					    3200      38400	   320	   50
+  126 Irene Mikkilineni 				    2700      32400	   270	   50
+  127 James Landry					    2400      28800	   240	   50
+  128 Steven Markle					    2200      26400	   220	   50
+  129 Laura Bissot					    3300      39600	   330	   50
+  130 Mozhe Atkinson					    2800      33600	   280	   50
+  131 James Marlow					    2500      30000	   250	   50
+  132 TJ Olson						    2100      25200	   210	   50
+  133 Jason Mallin					    3300      39600	   330	   50
+  134 Michael Rogers					    2900      34800	   290	   50
+  135 Ki Gee						    2400      28800	   240	   50
+  136 Hazel Philtanker					    2200      26400	   220	   50
+  137 Renske Ladwig					    3600      43200	   360	   50
+  138 Stephen Stiles					    3200      38400	   320	   50
+  139 John Seo						    2700      32400	   270	   50
+  140 Joshua Patel					    2500      30000	   250	   50
+  141 Trenna Rajs					    3500      42000	   350	   50
+  142 Curtis Davies					    3100      37200	   310	   50
+  143 Randall Matos					    2600      31200	   260	   50
+  144 Peter Vargas					    2500      30000	   250	   50
+  145 John Russell					   14000     168000	  1400	   80
+  146 Karen Partners					   13500     162000	  1350	   80
+  147 Alberto Errazuriz 				   12000     144000	  1200	   80
+  148 Gerald Cambrault					   11000     132000	  1100	   80
+  149 Eleni Zlotkey					   10500     126000	  1050	   80
+  150 Peter Tucker					   10000     120000	  1000	   80
+  151 David Bernstein					    9500     114000	   950	   80
+  152 Peter Hall					    9000     108000	   900	   80
+  153 Christopher Olsen 				    8000      96000	   800	   80
+  154 Nanette Cambrault 				    7500      90000	   750	   80
+  155 Oliver Tuvault					    7000      84000	   700	   80
+  156 Janette King					   10000     120000	  1000	   80
+  157 Patrick Sully					    9500     114000	   950	   80
+  158 Allan McEwen					    9000     108000	   900	   80
+  159 Lindsey Smith					    8000      96000	   800	   80
+  160 Louise Doran					    7500      90000	   750	   80
+  161 Sarath Sewall					    7000      84000	   700	   80
+  162 Clara Vishney					   10500     126000	  1050	   80
+  163 Danielle Greene					    9500     114000	   950	   80
+  164 Mattea Marvins					    7200      86400	   720	   80
+  165 David Lee 					    6800      81600	   680	   80
+  166 Sundar Ande					    6400      76800	   640	   80
+  167 Amit Banda					    6200      74400	   620	   80
+  168 Lisa Ozer 					   11500     138000	  1150	   80
+  169 Harrison Bloom					   10000     120000	  1000	   80
+  170 Tayler Fox					    9600     115200	   960	   80
+  171 William Smith					    7400      88800	   740	   80
+  172 Elizabeth Bates					    7300      87600	   730	   80
+  173 Sundita Kumar					    6100      73200	   610	   80
+  174 Ellen Abel					   11000     132000	  1100	   80
+  175 Alyssa Hutton					    8800     105600	   880	   80
+  176 Jonathon Taylor					    8600     103200	   860	   80
+  177 Jack Livingston					    8400     100800	   840	   80
+  178 Kimberely Grant					    7000      84000	   700
+  179 Charles Johnson					    6200      74400	   620	   80
+  180 Winston Taylor					    3200      38400	   320	   50
+  181 Jean Fleaur					    3100      37200	   310	   50
+  182 Martha Sullivan					    2500      30000	   250	   50
+  183 Girard Geoni					    2800      33600	   280	   50
+  184 Nandita Sarchand					    4200      50400	   420	   50
+  185 Alexis Bull					    4100      49200	   410	   50
+  186 Julia Dellinger					    3400      40800	   340	   50
+  187 Anthony Cabrio					    3000      36000	   300	   50
+  188 Kelly Chung					    3800      45600	   380	   50
+  189 Jennifer Dilly					    3600      43200	   360	   50
+  190 Timothy Gates					    2900      34800	   290	   50
+  191 Randall Perkins					    2500      30000	   250	   50
+  192 Sarah Bell					    4000      48000	   400	   50
+  193 Britney Everett					    3900      46800	   390	   50
+  194 Samuel McCain					    3200      38400	   320	   50
+  195 Vance Jones					    2800      33600	   280	   50
+  196 Alana Walsh					    3100      37200	   310	   50
+  197 Kevin Feeney					    3000      36000	   300	   50
+  198 Donald OConnell					    2600      31200	   260	   50
+  199 Douglas Grant					    2600      31200	   260	   50
+  200 Jennifer Whalen					    4400      52800	   440	   10
+  201 Michael Hartstein 				   13000     156000	  1300	   20
+  202 Pat Fay						    6000      72000	   600	   20
+  203 Susan Mavris					    6500      78000	   650	   40
+  204 Hermann Baer					   10000     120000	  1000	   70
+  205 Shelley Higgins					   12008     144096	1200.8	  110
+  206 William Gietz					    8300      99600	   830	  110
+
+107 rows selected.
+
 SQL> 
+
 
